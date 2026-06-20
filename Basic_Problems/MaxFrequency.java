@@ -1,5 +1,5 @@
 // PROBLEM: Find most frequent element (smallest if tie)
-// SOURCE: Striver Sheet - Basics | LeetCode #1838
+// SOURCE: Striver Sheet - Basics 
 // APPROACH: HashMap for frequency count, find smallest element with max frequency
 // TIME: O(n)
 
