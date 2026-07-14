@@ -7,7 +7,7 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-class Solution {
+class MaxFrequency {
     public int mostFrequentElement(int[] nums) {
         Map<Integer, Integer> map = new HashMap<>(); // <Number, Frequency>
         
