@@ -1,5 +1,5 @@
 // PROBLEM: Find the Second Largest Element in an Array
-// SOURCE: Arrays
+// SOURCE: Striver Sheet - Arrays
 // APPROACH: Traverse the array once while maintaining the largest and second largest distinct elements. Whenever a new largest element is found, update the second largest with the previous largest.
 // TIME: O(n)
 

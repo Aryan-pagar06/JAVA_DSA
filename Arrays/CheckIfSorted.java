@@ -1,5 +1,5 @@
 // PROBLEM: Check if an ArrayList is Sorted
-// SOURCE: Arrays
+// SOURCE: Striver Sheet - Arrays
 // APPROACH: Traverse the ArrayList once and compare every adjacent pair.
 // If any element is greater than the next element, return false immediately.
 // If no such pair is found, the ArrayList is sorted.

@@ -1,5 +1,5 @@
 // PROBLEM: Find the Largest Element in an Array
-// SOURCE: Arrays
+// SOURCE: Striver Sheet - Arrays
 // APPROACH: Assume the first element is the largest, traverse the array, and update the index whenever a larger element is found.
 // TIME: O(n)
 
