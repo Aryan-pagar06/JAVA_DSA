@@ -3,6 +3,10 @@
 // APPROACH: New array, two pointers: positives at even indices, negatives at odd indices
 // TIME: O(n) | SPACE: O(n)
 
+//Note to self - If there arent equal positive and negative just separate them in 2 different arrays 
+//               and merge them one by one and using if else check which are more and add it at the 
+//               end of answer array
+
 class Solution {
     public int[] rearrangeArray(int[] nums) {
         int[] answer = new int[nums.length];
